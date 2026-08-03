@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso CSS</title>
+    <link rel="shortcut icon" href="/Landing Page UCNL/images/LOGO (1).png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="nav">
+            <div class="nav_logo"> 
+                <h2 class="nav_title">Mich´s Bakery</h2>
+            </div>
+            
+            <ul class="nav_link nav_link-menu">
+                <li class="nav_items">
+                    <a href="" class="navlinks">Inicio</a>
+                </li>
+                
+                <li class="nav_items">
+                    <a href="" class="navlinks">Misión</a>
+                </li>
+                
+                <li class="nav_items">
+                    <a href="" class="navlinks">Quiénes somos</a>
+                </li> 
+                
+                <li class="nav_items">
+                    <a href="" class="navlinks">Contacto</a>
+                </li>
+                
+                <img src="/Landing Page UCNL/images/close.svg" alt="" class="nav_close">
+            
+            </ul>
+            
+            <div class="nav_menu">
+                <img src="/Landing Page UCNL/images/menu.svg" class="nav_img">
+            </div>
+        </nav>
+            
+            <section class="hero_container container"> 
+                <h1 class="hero_title">Mich´s Bakery</h1>
+                <p class="hero_paragraph">Hecho con amor, horneado para ti.</p>
+                <a href="#" class="cta">Haz tu pedido</a>
+            
+            </section>
+
+    </header>
+    <main>
+
+        <section class="container about">
+            <h2 class="subtitle">Quiénes somos</h2>
+            <p class="about_paragraph">Mich´s Bakery comenzó en Noviembre de 2024 con el propósito de ofrecer postres elaborados con amor y atención. Nos enfocamos en hacer diferentes tipos de postres artesanales, prestando atención a cada aspecto para que cada pedido tenga un sabor especial. Disfrutamos generar momentos agradables que complementen fiestas, encuentros o simplemente satisfagan un deseo del día.</p>
+
+            <div class="about_main">
+                <article class="about_icons">
+                    <img src="images/trozotorta.webp" class="about_icon">
+                    <h3 class="about_title">Postres decorados</h3>
+                </article>
+
+                <article class="about_icons">
+                    <img src="images/cupcake.png" class="about_icon">
+                    <h3 class="about_title">Horneando</h3>
+                </article>
+
+                <article class="about_icons">
+                    <img src="images/torta.webp" class="about_icon">
+                    <h3 class="about_title">Pasteles terminados o entregas</h3>
+                </article>
+            </div>
+        </section>
+
+        <section class="knowledge">
+            <div class="knowledge_container container">
+                <div class="knowledge_texts">
+                    <h2 class="subtitle">Misión</h2>
+                    <p class="knowledge_paragraph">Nuestro objetivo es elaborar postres de excelente calidad que ofrezcan alegría y plena satisfacción a quienes nos eligen, realizados con esmero, innovación y materias primas cuidadosamente seleccionadas. Aspiramos a ser un referente confiable para aquellos que buscan deleitarse con productos frescos, sabrosos y elaborados con amor.
+                    </p>
+                    <a href="*" class="cta">Contactanos</a>
+                </div>
+
+                <figure class class="knowledge_picture">
+                    <img src="/Landing Page UCNL/images/lana-mattice-gKrxflp1wv0-unsplash.jpg" class="knowledge_img">
+
+                </figure>
+            </div>
+        </section>
+
+        <section class="price container">
+            <h2 class="subtitle">Nuestros productos</h2>
+
+            <div class="price_table">
+                <div class="price_element">
+                    <p class="price_name">Pasteles</p>
+                    <h3 class="plan_price">Personalizados</h3>
+
+                    <div class="plan_items">
+                        <p class="plan_features">Diseño único</p>
+                        <p class="plan_features">Diferentes sabores</p>
+                        <p class="plan_features">Para cualquier evento</p>
+                    </div>
+
+                    <a href="#" class="price_cta">Ver opciones</a>
+                </div>
+
+                <div class="price_element price_element-best">
+                    <p class="plan_name">Cupcakes</p>
+                    <h3 class="plan_price">Decorados</h3>
+
+                    <div class="plan_items">
+                        <p class="plan_features">Variedad de sabores</p>
+                        <p class="plan_features">Decoración personalizada</p>
+                        <p class="plan_features">Ideales para regalos y eventos</p>
+                    </div>
+
+                    <a href="#" class="price_cta">Hacer pedido</a>
+                </div>
+
+                <div class="price_element">
+                    <p class="plan_name">Postres</p>
+                    <h3 class="plan_price">Artesanales</h3>
+
+                    <div class="plan_items">
+                        <p class="plan_features">Brownies y cheesecakes</p>
+                        <p class="plan_features">Galletas decoradas</p>
+                        <p class="plan_features">Elaborados diariamente</p>
+                    </div>
+
+                    <a href="#" class="price_cta">Conocer más</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="testimony">
+            <div class="testimony_container">
+                <img src="images/leftarrow.svg" class="testimony_arrow" id="before">
+                <section class="testimony_body testimony_body-show" data-id="1"> 
+                    <div class="testimony_texts">
+                        <h2 class="subtitle">Pasteles <span class="testimony_type">Personalizados</span></h2>
+                        <p class="testimony_review">Creamos pasteles únicos adaptados a cada ocasión, con diseños personalizados y sabores preparados para brindar una experiencia especial en cada celebración.</p>
+                    </div>
+
+                    <figure class="testimony_picture">
+                        <img src="images/pastelimg.avif" class="testimony_img">
+                    </figure>
+
+                </section>
+
+                <section class="testimony_body" data-id="2"> 
+                    <div class="testimony_texts">
+                        <h2 class="subtitle">Cupcakes <span class="testimony_type">Decorados</span></h2>
+                        <p class="testimony_review">Elaboramos cupcakes esponjosos y decorados a mano con detalles únicos para cualquier ocasión. 
+            Personalizamos colores, diseños y sabores para que cada uno sea tan especial como tu celebración.</p>
+                    </div>
+
+                    <figure class="testimony_picture">
+                        <img src="images/cupcakess.avif" class="testimony_img">
+                    </figure>
+
+                </section>
+
+                <section class="testimony_body" data-id="3"> 
+                    <div class="testimony_texts">
+                        <h2 class="subtitle">Postres <span class="testimony_type">Artesanales</span></h2>
+                        <p class="testimony_review">Preparamos una variedad de postres artesanales con ingredientes de alta calidad y un sabor irresistible. 
+            Desde opciones clásicas hasta creaciones exclusivas, cada postre está pensado para endulzar cualquier momento.</p>
+                    </div>
+
+                    <figure class="testimony_picture">
+                        <img src="images/postres.avif" class="testimony_img">
+                    </figure>
+
+                </section>
+  
+            <img src="images/rightarrow.svg" class="testimony_arrow" id="next">
+
+            </div>
+        </section>
+
+        <section class="question container">
+            <h2 class="subtitle">Preguntas frecuentes</h2>
+            <p class="question_paragraph">Resolvemos las dudas más comunes sobre nuestros pasteles, cupcakes y postres para ayudarte a elegir la mejor opción para tu celebración.</p>
+
+            <section class="questions_container">
+                <article class="questions_padding">
+                    <div class="questions_answer">
+                        <h3 class="questions_title">¿Con cuánto tiempo de anticipación debo hacer mi pedido?
+                            <span class="questions_arrow">
+                                <img src="images/caret-big-down.svg" class="questions_img">
+                            </span>
+                        </h3>
+
+                        <p class="questions_show">Recomendamos realizar tu pedido con anticipación de 5 a 7 días para asegurar la disponibilidad y poder preparar cada detalle de tu diseño.</p>
+                    </div>
+
+                </article>
+
+                <article class="questions_padding">
+                    <div class="questions_answer">
+                        <h3 class="questions_title">¿Qué sabores de pasteles y postres tienen disponibles?
+                            <span class="questions_arrow">
+                                <img src="images/caret-big-down.svg" class="questions_img">
+                            </span>
+                        </h3>
+
+                        <p class="questions_show">Contamos con diferentes sabores y combinaciones para que puedas elegir la opción que más se adapte a tu celebración y preferencias.</p>
+                    </div>
+
+                </article>
+
+                <article class="questions_padding">
+                    <div class="questions_answer">
+                        <h3 class="questions_title">¿Hacen entregas a domicilio?
+                            <span class="questions_arrow">
+                                <img src="images/caret-big-down.svg" class="questions_img">
+                            </span>
+                        </h3>
+
+                        <p class="questions_show">Ofrecemos opciones de entrega dependiendo de la ubicación y disponibilidad, para que tus pedidos lleguen en perfectas condiciones.</p>
+                    </div>
+
+                </article>
+            </section>
+
+        </section>
+
+        <section class="questions_offer">
+            <h2 class="subtitle">Experiencias Dulces</h2>
+            <p class="questions_copy">En Mich's Bakery brindamos servicios personalizados de repostería, combinando creatividad, calidad y dedicación para crear productos especiales que se adapten a cada celebración.
+                *Asesoría personalizada: Te ayudamos a elegir el diseño, tamaño y estilo ideal para tu celebración, tomando en cuenta tus ideas y necesidades.
+                *Diseños a medida: Creamos propuestas únicas inspiradas en la temática de tu evento, cuidando colores, detalles y presentación para lograr un resultado especial.
+                *Preparación para eventos: Realizamos pedidos pensados para celebraciones como cumpleaños, reuniones y fechas especiales, adaptándonos a la cantidad y estilo que necesitas. </p>
+                <a href="#" class="cta">Pide ahora</a>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <section class="footer_container container">
+            
+            <nav class="nav nav-footer">
+                <h2 class="footer_title">Mich´s Bakery</h2>
+               
+                <ul class="nav_link nav_link-footer">
+                    <li class="nav_items">
+                        <a href="" class="navlinks">Inicio</a>
+                    </li>
+                
+                    <li class="nav_items">
+                        <a href="" class="navlinks">Misión</a>
+                    </li>
+                
+                    <li class="nav_items">
+                        <a href="" class="navlinks">Quiénes somos</a>
+                    </li> 
+                
+                    <li class="nav_items">
+                        <a href="" class="navlinks">Contacto</a>
+                    </li>        
+                </ul>
+            </nav>
+
+            <form class="footer_forms">
+                <h2 class="footer_newsletter">Siguenos</h2>
+                <div class="footer_inputs">
+                    <input type="email" placeholder="email" class="footer_input">
+                    <input type="submit" value="Registrate" class="footer_submit">
+                </div>
+            </form>
+        </section>
+
+        <section class="footer_copy container">
+            <div class="footer_social">
+                <a href="#" class="footer_icons"><img src="images/ig.png" class="footer_img"></a>
+                <a href="#" class="footer_icons"><img src="images/tiktok.png"class="footer_img"></a>
+                <a href="#" class="footer_icons"><img src="images/descarga.png"class="footer_img"></a>
+            </div>
+
+            <h3 class="footer_copyright">Derechos reservados</h3>
+        </section>
+    </footer>
+
+<script src="js/slider.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/menu.js"></script>
+
+</body>
+</html>
+
